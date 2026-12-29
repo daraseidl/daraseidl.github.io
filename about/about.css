@@ -1,0 +1,100 @@
+html, body{
+  max-width: 100%;
+  padding:0;
+  margin:0;
+  font-family: 'Abel';
+  font-size: 18px;
+}
+
+
+
+.project_menu_home{
+  font-family: 'Sue Ellen Francisco';
+  font-size: 45px;
+  font-style: italic;
+  text-align: center;
+}
+
+.project_menu_home a:link{
+  color: #00cdcd;
+  text-decoration: none;
+  font-weight: bold;
+  float: left;
+  margin-left: 20px;
+}
+
+.project_menu_home a:visited {
+  text-decoration: none;
+  color: #00cdcd;
+}
+
+.project_menu_home a:hover {
+  text-decoration: none;
+  color: #000000;
+  transition: color .1s ease-out;
+  -moz-transition: color .1s ease-out;
+  -webkit-transition: color .1s ease-out;
+  -o-transition: color .1s ease-out;
+}
+.project_menu_home a:active {
+  text-decoration: none;
+}
+
+
+.project_menu_title{
+  font-family: 'Cabin Sketch';
+  font-size: 80px;
+  margin-left: -100px;
+}
+
+
+
+@media (max-width: 500px) {
+  .project_menu_title{
+    font-size: 40px;
+    margin-left: -50px;
+  }
+  .project_menu_home{
+    font-size: 25px;
+  }
+}
+
+
+#outer{
+  height:80%;
+  width:80%;
+  vertical-align:middle;
+  text-align: center;
+}
+
+#container {
+  text-align: center;
+  position:relative;
+  vertical-align:middle;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  padding-top:100px;
+  margin-right: 100px;
+}
+
+li {
+  display: inline;
+}
+a:link {
+  color: #00cdcd;
+  font-weight: bold;
+  font-family: 'Sue Ellen Francisco';
+}
+
+a:visited {
+  color: #00cdcd;
+}
+
+a:hover {
+  color: #000000;
+  transition: color .1s ease-out;
+  -moz-transition: color .1s ease-out;
+  -webkit-transition: color .1s ease-out;
+  -o-transition: color .1s ease-out;
+}

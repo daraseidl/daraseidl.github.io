@@ -1,0 +1,142 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>d a r a</title>
+<meta name="description" content="maps, privacy, and GIS" />
+<meta name="keywords" content="maps, gis, cartography" />
+<link rel="shortcut icon" type="image/png" href="img/glob.ico">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<link href="https://fonts.googleapis.com/css?family=Cabin+Sketch" rel="stylesheet" type="text/css" />
+<link href="https://fonts.googleapis.com/css?family=Sue+Ellen+Francisco" rel="stylesheet" type="text/css" />
+<link href="https://fonts.googleapis.com/css?family=Abel" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="about.css" />
+<style>
+  
+    /* TEDx embed */
+    .video-container {
+      position: relative;
+      aspect-ratio: 16/9;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 0.5px solid var(--border);
+      margin-top: 1.5rem;
+    }
+    .video-preview {
+      position: absolute;
+      inset: 0;
+      cursor: pointer;
+      z-index: 2;
+    }
+    .video-preview-img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+      transition: transform 0.3s ease;
+    }
+    .video-preview:hover .video-preview-img { transform: scale(1.02); }
+    .video-play-btn {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(0,0,0,0.25);
+      transition: background 0.2s;
+    }
+    .video-preview:hover .video-play-btn { background: rgba(0,0,0,0.4); }
+    .video-play-btn svg {
+      background: #1D9E75;
+      border-radius: 50%;
+      padding: 18px 16px 18px 20px;
+      width: 30px; height: 30px;
+      transition: transform 0.2s;
+    }
+    .video-preview:hover .video-play-btn svg { transform: scale(1.08); }
+    #video-iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      z-index: 1;
+    }
+
+    /* Smaller video on desktop */
+    @media (min-width: 769px) {
+      .video-container { max-width: 480px; margin-left: auto; margin-right: auto;}
+    }
+
+    /* Wider text margins on desktop */
+    @media (min-width: 769px) {
+      #container { box-sizing: border-box; padding-left: 12%; padding-right: 12%; }
+    }
+
+</style>
+</head>
+
+
+
+<body>
+<div class="project_menu_home">
+  <a href="../../">home</a>
+  <!-- <span class="project_menu_title">a b o u t</span> -->
+</div>
+<!-- <span style="font-size:80px; text-align:center">m a p s</span> -->
+
+
+<div id="container">
+    <li>
+    As a geospatial professional, I love to design custom maps and spatial analyses.
+    <br>
+    <br>
+    I'm currently a GIS consultant at Globechalk Geographics, LLC. I provide spatial data analysis and mapping services to clients in public health,
+    business, demographics, and the great outdoors.
+    <br>
+    <br>  
+    I also write about geomasking techniques and location surveillance. I'm particularly interested in societal and individual reactions to geoprivacy challenges over time.
+    <br>
+    <br>
+    <div class="video-container" id="video-container">
+          <div class="video-preview" id="video-preview" onclick="playVideo()">
+            <img src="img/Seidl_TEDx.jpg" alt="Dara Seidl TEDx Talk" class="video-preview-img" />
+            <div class="video-play-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <polygon points="6,3 21,12 6,21" fill="#fdfcf9"/>
+              </svg>
+            </div>
+          </div>
+          <iframe id="video-iframe"
+            src="about:blank"
+            data-src="https://www.youtube.com/embed/R6ZigVXPjpU?autoplay=1&si=MM4TTCy7natfEDub"
+            title="Dara Seidl TEDx Talk — Geoprivacy and Location Data"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+    </div>
+    <br>
+    <br>
+    <!-- <p class="video-caption"><i>Freedom in Untracked Places - TEDx</i></p> -->
+    My NSF-funded dissertation work is in the <a href= https://doi.org/10.1080/24694452.2019.1654843> <i>Annals of the American Association of Geographers</i></a>. It's about the prevalence of
+    strategies individuals use to protect their location privacy. The results demonstrate that adults do try to hide their physical locations, and this location masking takes
+    place across demographic groups.
+    <br>
+    <br>
+    As a 2019-2020 American Geographical Society (AGS) <a href=https://ethicalgeo.org/ethicalgeo-fellows-report-results/>EthicalGEO Fellow</a>, I flexed my creative side in developing short films to use as teaching tools for geoprivacy concepts.
+    One of the fan favorites from this series is <a href=https://vimeo.com/469610867/>License Plates</a> featuring the Repo Man.
+    <br>
+    <br>  
+     When I'm not reading up on privacy issues and designing sweet maps, I'm out on the trails. </a>
+    </li>
+</div>
+
+  <script>
+    function playVideo() {
+      const iframe = document.getElementById('video-iframe');
+      const preview = document.getElementById('video-preview');
+      iframe.src = iframe.dataset.src;
+      preview.style.display = 'none';
+    }
+  </script>
+
+</body>
+
+
+</html>
